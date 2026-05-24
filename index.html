@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amazon Clone</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./responsive.css">
+    <script defer src="./script.js"></script>
+</head>
+
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar" id="sidebar">
+
+        <button class="close-btn" id="closeBtn">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <div class="sidebar-header">
+
+            <i class="fa-solid fa-circle-user"></i>
+
+            Hello, sign in
+
+        </div>
+
+        <div class="sidebar-section">
+
+            <h2>Digital Content & Devices</h2>
+
+            <ul>
+
+                <li>Prime Video <i class="fa-solid fa-chevron-right"></i></li>
+
+                <li>Amazon Music <i class="fa-solid fa-chevron-right"></i></li>
+
+                <li>Kindle E-readers & Books <i class="fa-solid fa-chevron-right"></i></li>
+
+                <li>Amazon Appstore <i class="fa-solid fa-chevron-right"></i></li>
+
+            </ul>
+
+        </div>
+
+        <div class="sidebar-section">
+
+            <h2>Shop by Department</h2>
+
+            <ul>
+
+                <li>Electronics <i class="fa-solid fa-chevron-right"></i></li>
+
+                <li>Computers <i class="fa-solid fa-chevron-right"></i></li>
+
+                <li>Smart Home <i class="fa-solid fa-chevron-right"></i></li>
+
+                <li>Arts & Crafts <i class="fa-solid fa-chevron-right"></i></li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="nav-left">
+
+            <img class="logo" src="https://pngimg.com/uploads/amazon/amazon_PNG11.png" alt="amazon">
+
+            <div class="location">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <small>Deliver to</small>
+
+                    <p>Pakistan</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SEARCH -->
+
+        <div class="search-wrapper">
+
+            <div class="search-bar">
+
+                <select>
+
+                    <option>All</option>
+
+                </select>
+
+                <input type="text" placeholder="Search Amazon">
+
+                <button class="search-btn">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="nav-right">
+
+            <div class="nav-item">
+
+                <small>EN</small>
+
+            </div>
+
+            <!-- ACCOUNT -->
+
+            <div class="nav-item account">
+
+                <small>Hello, sign in</small>
+
+                <p>Account & Lists</p>
+
+                <!-- SAME SIGN IN BOX -->
+
+                <div class="account-dropdown">
+
+                    <div class="dropdown-top">
+
+                        <button>Sign in</button>
+
+                        <p>
+
+                            New customer?
+
+                            <span style="color:#007185; cursor:pointer;">
+                                Start here.
+                            </span>
+
+                        </p>
+
+                    </div>
+
+                    <div class="dropdown-content">
+
+                        <div class="dropdown-column">
+
+                            <h3>Your Lists</h3>
+
+                            <ul>
+
+                                <li>Create a List</li>
+
+                                <li>Find a List or Registry</li>
+
+                            </ul>
+
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="dropdown-column">
+
+                            <h3>Your Account</h3>
+
+                            <ul>
+
+                                <li>Account</li>
+
+                                <li>Orders</li>
+
+                                <li>Recommendations</li>
+
+                                <li>Browsing History</li>
+
+                                <li>Watchlist</li>
+
+                                <li>Music Library</li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RETURNS -->
+
+            <div class="nav-item">
+
+                <small>Returns</small>
+
+                <p>& Orders</p>
+
+            </div>
+
+            <!-- CART -->
+
+            <div class="cart">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>Cart</span>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- DESKTOP NAV -->
+
+    <div class="bottom-nav">
+
+        <a href="#" id="menuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+            All
+
+        </a>
+
+        <a href="#">Today's Deals</a>
+
+        <a href="#">Gift Cards</a>
+
+        <a href="#">Sell</a>
+
+        <a href="#">Registry</a>
+
+        <a href="#">Prime Video</a>
+
+        <a href="#">Customer Service</a>
+
+    </div>
+
+    <!-- MOBILE NAV -->
+
+    <div class="mobile-bottom">
+
+        <button id="mobileMenuBtn">
+
+            <i class="fa-solid fa-bars"></i>
+
+            All
+
+        </button>
+
+    </div>
+
+    <!-- =========================
+     HERO SLIDER
+========================= -->
+
+    <section class="hero">
+
+        <button class="arrow prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <button class="arrow next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="slides" id="slides">
+
+            <div class="slide">
+                <!-- SLIDE 1 -->
+                <img src="./images/hero1.jpg" alt="">
+            </div>
+
+            <!-- SLIDE 2 -->
+
+            <div class="slide"><img src="./images/hero2.jpg" alt=""></div>
+
+            <!-- SLIDE 3 -->
+
+            <div class="slide"><img src="./images/hero3.jpg" alt=""></div>
+
+            <div class="slide"><img src="./images/hero4.jpg" alt=""></div>
+        </div>
+
+    </section>
+
+    <!-- =========================
+     GRID SECTION
+========================= -->
+
+    <section class="grid-wrapper">
+
+        <div class="grid">
+
+            <!-- CARD 1 -->
+
+            <div class="card">
+
+                <div>
+
+                    <h2>Get your game on</h2>
+
+                    <img class="big-image" src="./images/cart1.jpg" alt="gaming">
+
+                </div>
+
+                <a href="#">Shop gaming</a>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="card">
+
+                <div>
+
+                    <h2>Shop Fashion for less</h2>
+
+                    <div class="mini-grid">
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart2.jpg">
+
+                            <p>Jeans under $50</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart3.jpg">
+
+                            <p>Tops under $25</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart4.jpg">
+
+                            <p>Dresses under $30</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart5.jpg">
+
+                            <p>Shoes under $50</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="#">See all deals</a>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="card">
+
+                <div>
+
+                    <h2>New home arrivals under $50</h2>
+
+                    <div class="mini-grid">
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart6.jpg">
+
+                            <p>Kitchen & Dining</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart7.jpg">
+
+                            <p>Home Improvement</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart8.jpg">
+
+                            <p>Décor</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart9.jpg">
+
+                            <p>Bedding & Bath</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Shop the latest from Home</a>
+
+            </div>
+
+            <!-- CARD 4 -->
+
+            <div class="card">
+
+                <div>
+
+                    <h2>Top categories in Kitchen appliances</h2>
+
+                    <img class="big-image" src="./images/cart10.jpg">
+
+                    <div class="mini-grid">
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart11.jpg">
+
+                            <p>Coffee</p>
+
+                        </div>
+
+                        <div class="mini-item">
+
+                            <img src="./images/cart12.jpg">
+
+                            <p>Pots and Pans</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Explore all products in Kitchen</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="slider-section">
+
+        <h2 class="slider-title">
+            Best Sellers in Clothing, Shoes & Jewelry
+        </h2>
+
+        <!-- BUTTON -->
+
+        <button class="slider-btn prev" id="prevBtn">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <!-- BUTTON -->
+
+        <button class="slider-btn next" id="nextBtn">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+        <!-- SLIDER -->
+
+        <div class="slider-container">
+
+            <div class="slider-track" id="sliderTrack">
+
+                <!-- PRODUCT -->
+
+                <div class="product">
+
+                    <img src="./images/cart13.jpg">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart14.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart15.jpg">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart16.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart17.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart18.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart19.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart20.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart21.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart22.jpg" alt="product">
+
+                </div>
+
+
+
+
+                <div class="product">
+
+                    <img src="./images/cart23.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart24.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart25.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart26.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart27.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart28.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart29.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart30.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart31.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart32.jpg" alt="product">
+
+                </div>
+
+                <div class="product">
+
+                    <img src="./images/cart33.jpg" alt="product">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="cards-grid">
+
+        <!-- CARD 1 -->
+
+        <div class="card">
+
+            <div>
+
+                <h2>Gaming merchandise</h2>
+
+                <div class="mini-grid">
+
+                    <div class="item">
+                        <img src="./images/cart35.jpg">
+                        <p>Apparel</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart36.jpg">
+                        <p>Hats</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart37.jpg">
+                        <p>Action figure</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart38.jpg">
+                        <p>Mugs</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#">See more</a>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+
+            <div>
+
+                <h2>Most-loved travel essentials</h2>
+
+                <div class="mini-grid">
+
+                    <div class="item">
+                        <img src="./images/cart39.jpg">
+                        <p>Backpacks</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart40.jpg">
+                        <p>Suitcases</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart41.jpg">
+                        <p>Accessories</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart42.jpg">
+                        <p>Handbags</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#">Discover more</a>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+
+            <div>
+
+                <h2>Have more fun with family</h2>
+
+                <div class="mini-grid">
+
+                    <div class="item">
+                        <img src="./images/cart43.jpg">
+                        <p>Outdoor Play Sets</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart44.jpg">
+                        <p>Learning Toys</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart45.jpg">
+                        <p>Action Figures</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart46.jpg">
+                        <p>Pretend Play Toys</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#">See more</a>
+
+        </div>
+
+        <!-- CARD 4 -->
+
+        <div class="card">
+
+            <div>
+
+                <h2>Gear up to get fit</h2>
+
+                <div class="mini-grid">
+
+                    <div class="item">
+                        <img src="./images/cart47.jpg">
+                        <p>Clothing</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart48.jpg">
+                        <p>Trackers</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart49.jpg">
+                        <p>Equipment</p>
+                    </div>
+
+                    <div class="item">
+                        <img src="./images/cart50.jpg">
+                        <p>Deals</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#">Discover more</a>
+
+        </div>
+
+    </div>
+
+
+    <section class="pk-section">
+
+        <h2>Top picks for Pakistan</h2>
+
+        <div class="pk-slider-wrapper">
+
+            <button class="pk-slide-btn pk-prev-btn" id="pkPrevBtn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="pk-product-slider" id="pkSlider">
+
+                <div class="pk-product-item">
+                    <img src="./images/cart52.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart51.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart53.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart54.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart55.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart56.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart57.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart58.jpg">
+                </div>
+
+
+
+
+                <div class="pk-product-item">
+                    <img src="./images/cart59.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart60.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart61.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart62.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart63.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart64.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart65.jpg">
+                </div>
+
+                <div class="pk-product-item">
+                    <img src="./images/cart65.jpg">
+                </div>
+
+
+
+            </div>
+
+            <button class="pk-slide-btn pk-next-btn" id="pkNextBtn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <section class="shop-section">
+
+        <h2>Trending Products</h2>
+
+        <div class="shop-slider-wrapper">
+
+            <button class="shop-slide-btn shop-prev-btn" id="shopPrevBtn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="shop-product-slider" id="shopSlider">
+
+                <div class="shop-product-item">
+                    <img src="./images/cart66.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart67.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart68.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart69.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart70.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart71.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart72.jpg">
+                </div>
+
+
+
+                <div class="shop-product-item">
+                    <img src="./images/cart73.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart74.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart75.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart76.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart77.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart78.jpg">
+                </div>
+
+                <div class="shop-product-item">
+                    <img src="./images/cart79.jpg">
+                </div>
+
+
+
+                <div class="shop-product-item">
+                    <img src="./images/cart80.jpg">
+                </div>
+
+
+            </div>
+
+            <button class="shop-slide-btn shop-next-btn" id="shopNextBtn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="amazon-cards">
+
+        <!-- CARD 1 -->
+
+        <div class="amz-card">
+
+            <h2>Level up your gaming</h2>
+
+            <div class="amz-grid">
+
+                <div class="amz-item">
+                    <img src="./images/cart81.jpg">
+                    <p>PC gaming</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart82.jpg">
+                    <p>Xbox</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart83.jpg">
+                    <p>PlayStation</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart84.jpg">
+                    <p>Nintendo Switch</p>
+                </div>
+
+            </div>
+
+            <a href="#">Shop the latest in gaming</a>
+
+        </div>
+
+
+
+        <!-- CARD 2 -->
+
+        <div class="amz-card">
+
+            <h2>Upgrade on Tech</h2>
+
+            <div class="amz-grid">
+
+                <div class="amz-item">
+                    <img src="./images/cart85.jpg">
+                    <p>PC</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart86.jpg">
+                    <p>Wireless</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart87.jpg">
+                    <p>Software</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart88.jpg">
+                    <p>Home entertainment</p>
+                </div>
+
+            </div>
+
+            <a href="#">Shop all tech deals</a>
+
+        </div>
+
+
+
+        <!-- CARD 3 -->
+
+        <div class="amz-card">
+
+            <h2>Home & Kitchen essentials</h2>
+
+            <div class="amz-grid">
+
+                <div class="amz-item">
+                    <img src="./images/cart89.jpg">
+                    <p>Coffee Machines</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart90.jpg">
+                    <p>Multi-Cookers</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart91.jpg">
+                    <p>Vacuum Cleaner</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart92.jpg">
+                    <p>Iron and Steamer</p>
+                </div>
+
+            </div>
+
+            <a href="#">Shop now</a>
+
+        </div>
+
+
+
+        <!-- CARD 4 -->
+
+        <div class="amz-card">
+
+            <h2>Score the top PCs & Accessories</h2>
+
+            <div class="amz-grid">
+
+                <div class="amz-item">
+                    <img src="./images/cart93.jpg">
+                    <p>Desktops</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart94.jpg">
+                    <p>Laptops</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart95.jpg">
+                    <p>Hard Drives</p>
+                </div>
+
+                <div class="amz-item">
+                    <img src="./images/cart96.jpg">
+                    <p>PC Accessories</p>
+                </div>
+
+            </div>
+
+            <a href="#">See more</a>
+
+        </div>
+
+    </section>
+
+    <section class="resumeSliderSection">
+
+        <div class="resumeSliderBox">
+
+            <div class="resumeTop">
+
+                <h2>Pick up where you left off</h2>
+
+                <a href="#">See more</a>
+
+            </div>
+
+            <button class="resumeBtn resumePrev" id="resumePrev">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="resumeTrack" id="resumeTrack">
+
+                <div class="resumeItem">
+                    <img src="./images/cart97.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart98.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart99.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart99.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart100.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart101.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart102.jpg">
+                </div>
+
+
+
+
+                <div class="resumeItem">
+                    <img src="./images/cart103.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart104.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart105.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart106.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart107.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart108.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart109.jpg">
+                </div>
+
+
+                <div class="resumeItem">
+                    <img src="./images/cart110.jpg">
+                </div>
+
+            </div>
+
+            <button class="resumeBtn resumeNext" id="resumeNext">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="history-slider-box">
+
+        <div class="history-head">
+
+            <h2>Based on your browsing history</h2>
+
+            <a href="#">See more</a>
+
+        </div>
+
+        <div class="history-wrap">
+
+            <button class="history-arrow history-left" id="historyLeftBtn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="history-track" id="historyTrack">
+
+                <div class="resumeItem">
+                    <img src="./images/cart111.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart112.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart113.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart114.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart115.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart116.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart117.jpg">
+                </div>
+
+
+
+
+                <div class="resumeItem">
+                    <img src="./images/cart118.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart119.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart120.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart121.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart122.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart123.jpg">
+                </div>
+
+                <div class="resumeItem">
+                    <img src="./images/cart124.jpg">
+                </div>
+
+
+                <div class="resumeItem">
+                    <img src="./images/cart125.jpg">
+                </div>
+            </div>
+
+            <button class="history-arrow history-right" id="historyRightBtn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="amazon-signin-box">
+
+        <div class="amazon-signin-card">
+
+            <h2>See personalized recommendations</h2>
+
+            <button class="amazon-signin-btn">
+                Sign in
+            </button>
+
+            <p>
+                New customer?
+                <a href="#">Start here.</a>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <footer class="amz-footer-wrap">
+
+        <!-- TOP BUTTON -->
+
+        <div class="amz-top-btn">
+            <a href="#">Back to top</a>
+        </div>
+
+        <!-- MAIN FOOTER -->
+
+        <div class="amz-footer-main">
+
+            <div class="amz-footer-grid">
+
+                <div class="amz-footer-col">
+
+                    <h3>Get to Know Us</h3>
+
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                    <a href="#">About Amazon</a>
+                    <a href="#">Investor Relations</a>
+                    <a href="#">Amazon Devices</a>
+                    <a href="#">Amazon Science</a>
+
+                </div>
+
+                <div class="amz-footer-col">
+
+                    <h3>Make Money with Us</h3>
+
+                    <a href="#">Sell products on Amazon</a>
+                    <a href="#">Sell on Amazon Business</a>
+                    <a href="#">Sell apps on Amazon</a>
+                    <a href="#">Become an Affiliate</a>
+                    <a href="#">Advertise Your Products</a>
+                    <a href="#">Self-Publish with Us</a>
+                    <a href="#">Host an Amazon Hub</a>
+                    <a href="#">› See More Make Money with Us</a>
+
+                </div>
+
+                <div class="amz-footer-col">
+
+                    <h3>Amazon Payment Products</h3>
+
+                    <a href="#">Amazon Business Card</a>
+                    <a href="#">Shop with Points</a>
+                    <a href="#">Reload Your Balance</a>
+                    <a href="#">Amazon Currency Converter</a>
+
+                </div>
+
+                <div class="amz-footer-col">
+
+                    <h3>Let Us Help You</h3>
+
+                    <a href="#">Amazon and COVID-19</a>
+                    <a href="#">Your Account</a>
+                    <a href="#">Your Orders</a>
+                    <a href="#">Shipping Rates & Policies</a>
+                    <a href="#">Returns & Replacements</a>
+                    <a href="#">Manage Your Content and Devices</a>
+                    <a href="#">Help</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+
+        <div class="amz-footer-bottom">
+
+            <img src="https://pngimg.com/uploads/amazon/amazon_PNG11.png" alt="amazon">
+
+            <button class="amz-foot-btn">
+                🌐 English
+            </button>
+
+            <button class="amz-foot-btn">
+                PKR Pakistani Rupee
+            </button>
+
+            <button class="amz-foot-btn">
+                🇺🇸 United States
+            </button>
+
+        </div>
+
+
+        <section class="amazon-services-footer">
+
+            <div class="amazon-services-grid">
+
+                <div class="amazon-service-item">
+                    <h4>Amazon Music</h4>
+                    <p>Stream millions<br>of songs</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Amazon Ads</h4>
+                    <p>Reach customers<br>wherever they spend their time</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>6pm</h4>
+                    <p>Score deals<br>on fashion brands</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>AbeBooks</h4>
+                    <p>Books, art<br>& collectibles</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>ACX</h4>
+                    <p>Audiobook Publishing<br>Made Easy</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Sell on Amazon</h4>
+                    <p>Start a Selling Account</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Veeqo</h4>
+                    <p>Shipping Software<br>Inventory Management</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Amazon Business</h4>
+                    <p>Everything For<br>Your Business</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>AmazonGlobal</h4>
+                    <p>Ship Orders<br>Internationally</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Amazon Web Services</h4>
+                    <p>Scalable Cloud<br>Computing Services</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Audible</h4>
+                    <p>Listen to Books & Original Audio</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Box Office Mojo</h4>
+                    <p>Find Movie<br>Box Office Data</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>Goodreads</h4>
+                    <p>Book reviews<br>& recommendations</p>
+                </div>
+
+                <div class="amazon-service-item">
+                    <h4>IMDb</h4>
+                    <p>Movies, TV<br>& Celebrities</p>
+                </div>
+
+            </div>
+
+            <div class="amazon-legal-footer">
+
+                <div class="amazon-legal-links">
+
+                    <a href="#">Conditions of Use</a>
+
+                    <a href="#">Privacy Notice</a>
+
+                    <a href="#">Consumer Health Data Privacy Disclosure</a>
+
+                    <a href="#">Your Ads Privacy Choices</a>
+
+                </div>
+
+                <p>
+                    © 1996-2026, Amazon.com, Inc. or its affiliates
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </footer>
+
+
+</body>
+
+</html>
